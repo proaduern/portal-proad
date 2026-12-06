@@ -434,34 +434,27 @@ export default function EstoquePatrimonioPage() {
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans">
-      {/* Top Header */}
-      <header className="border-b border-white/10 bg-slate-900/90 backdrop-blur-md sticky top-0 z-40 px-6 py-4">
-        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div className="flex items-center gap-3">
+      {/* Top Header Oficial UERN */}
+      <header className="sticky top-0 z-40 min-h-[54px] border-b-[2.5px] border-[#009FDF] bg-[#353C7C] px-4 md:px-6 py-2 text-white shadow-md flex items-center">
+        <div className="max-w-7xl w-full mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="flex items-center gap-3 shrink-0">
             <Link
               href="/hub"
-              className="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition"
+              className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white transition"
               title="Voltar ao Hub PROAD"
             >
-              <ArrowLeft className="w-5 h-5" />
+              <ArrowLeft className="w-4 h-4" />
             </Link>
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center font-bold text-slate-950 shadow-md">
-              <Package className="w-6 h-6" />
+            <div className="flex flex-col items-start leading-none">
+              <img src="/logo-uern-branca.png" alt="UERN" className="h-[19px] w-auto object-contain" />
+              <span className="mt-1 text-[9px] font-bold uppercase tracking-[0.13em] text-[#C7E8FA] whitespace-nowrap">
+                Patrimônio e Almoxarifado
+              </span>
             </div>
-            <div>
-              <div className="flex items-center gap-2">
-                <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400">
-                  UERN • PROAD • DMP / SPAT
-                </span>
-                <span className="text-[10px] bg-emerald-500/15 text-emerald-300 px-2 py-0.2 rounded-full border border-emerald-500/30 font-semibold">
-                  Sincronizado com Firebase
-                </span>
-              </div>
-              <h1 className="text-base sm:text-lg font-bold text-white tracking-tight flex items-center gap-2">
-                <span>Controle de Estoque e Entregas</span>
-                <span className="text-xs text-slate-400 font-normal hidden md:inline">
-                  • Almoxarifado Central e Gestão de Patrimônio
-                </span>
+            <div className="hidden h-7 w-px bg-white/20 md:block" />
+            <div className="hidden md:flex items-center gap-2">
+              <h1 className="text-xs font-semibold text-white/90 whitespace-nowrap">
+                Controle de Estoque e Entregas • DMP / SPAT
               </h1>
             </div>
           </div>

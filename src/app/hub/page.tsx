@@ -284,24 +284,29 @@ export default function HubPage() {
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col justify-between">
       <BarraImpersonacaoAdmin sessaoReal={realUser} sessaoAtual={user} />
-      {/* Top Header / Navbar */}
-      <header className="border-b border-white/10 bg-slate-900/90 backdrop-blur-md sticky top-0 z-40 px-6 py-3.5">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
-          {/* Logo & Identidade */}
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center font-bold text-slate-950 shadow-md">
-              <Building2 className="w-6 h-6" />
+      {/* Top Header / Navbar Oficial UERN */}
+      <header className="sticky top-0 z-40 h-[54px] border-b-[2.5px] border-[#009FDF] bg-[#353C7C] px-4 md:px-6 text-white shadow-md flex items-center">
+        <div className="max-w-7xl w-full mx-auto flex items-center justify-between gap-4">
+          {/* Marca Oficial UERN + Nome do Subsistema */}
+          <div className="flex items-center gap-3.5 shrink-0">
+            <div className="flex flex-col items-start leading-none">
+              <img
+                src="/logo-uern-branca.png"
+                alt="UERN"
+                className="h-[19px] w-auto object-contain"
+              />
+              <span className="mt-1 text-[9px] font-bold uppercase tracking-[0.13em] text-[#C7E8FA] whitespace-nowrap">
+                Portal PROAD
+              </span>
             </div>
-            <div>
-              <div className="flex items-center gap-2">
-                <span className="text-xs font-bold uppercase tracking-wider text-amber-400">UERN • PROAD</span>
-                <span className="text-[10px] bg-amber-500/10 text-amber-300 px-2 py-0.5 rounded-full border border-amber-500/20 font-medium">
-                  Portal Central SSO
-                </span>
-              </div>
-              <h1 className="text-sm font-bold text-white tracking-tight">
+            <div className="hidden h-7 w-px bg-white/20 md:block" />
+            <div className="hidden md:flex items-center gap-2">
+              <h1 className="text-xs font-semibold text-white/90 whitespace-nowrap">
                 Painel Integrado de Sistemas
               </h1>
+              <span className="text-[10px] bg-white/10 text-[#C7E8FA] px-2 py-0.5 rounded-full border border-white/20 font-bold">
+                SSO
+              </span>
             </div>
           </div>
 
